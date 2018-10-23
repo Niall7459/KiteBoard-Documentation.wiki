@@ -1,4 +1,4 @@
-![](https://camo.githubusercontent.com/801f7924cac9e23247ba250343fe48d142ec971a/687474703a2f2f3136372e39392e3139362e3138342f696d616765732f75706c6f6164732f76384a56635966494a642e706e67)
+![](https://i.imgur.com/IzpGocx.png)
 
 **Supported Versions:**
 MC 1.7 - 1.13.2
