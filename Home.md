@@ -1,19 +1,22 @@
 <p align="center">
-  <img src="http://167.99.196.184/images/uploads/v8JVcYfIJd.png" alt="KiteBoard Logo"/>
+  <img src="https://i.imgur.com/3aB1yGv.png" alt="KiteBoard Logo"/>
 </p>
 
-## Supported versions
-Support is only provided for the following releases:
-* KiteBoard 1.8.10 - 1.8.13 on MC 1.7 - 1.13.2
-* KiteBoard 1.6.13 - 1.6.13 on MC 1.7 - 1.11.2
+KiteBoard is a powerfull plugin for making a neat looking scoreboard and tablist.  
+Please use the latest version from the [Spigot-page](https://www.spigotmc.org/resources/13694/) for your server (Supports MC 1.7 - 1.13.2)
 
-Quick Links:
-* [Server Requirements](https://github.com/Niall7459/KiteBoard-Documentation/wiki/Server-Requirements)
-* [Commands](https://github.com/Niall7459/KiteBoard-Documentation/wiki/Commands)
-* [Main Configuration](https://github.com/Niall7459/KiteBoard-Documentation/wiki/Main-Configuration)
-* [Board Configuration](https://github.com/Niall7459/KiteBoard-Documentation/wiki/Board-Configurations)
-* [Animations](https://github.com/Niall7459/KiteBoard-Documentation/wiki/Animations)
+## Support
+Support is only provided to the following versions of KiteBoard:
+* 1.6.13 - 1.6.13
+* 1.8.10 - latest
 
-Getting help:<br>
-See [Troubleshooting](https://github.com/Niall7459/KiteBoard-Documentation/wiki/Troubleshooting)
+## First steps
+* [[Server Requirements]]
+* [[Commands]]
+* [[Main Configuration]]
+* [[Board Configurations]]
+* [[Animations]]
+
+## Having issues?
+See [[Troubleshooting]]
 
