@@ -2,4 +2,16 @@
   <img src="http://167.99.196.184/images/uploads/v8JVcYfIJd.png" alt="KiteBoard Logo"/>
 </p>
 
-## KiteBoard documentation
+## Supported versions
+Support is only provided for the following releases:
+* KiteBoard 1.8.10 - 1.8.13 on MC 1.7 - 1.13.2
+* KiteBoard 1.6.13 - 1.6.13 on MC 1.7 - 1.11.2
+
+Quick Links:
+* [Server requirements](https://github.com/Niall7459/KiteBoard-Documentation/wiki/Requirements)
+* [Main Configuration](https://github.com/Niall7459/KiteBoard-Documentation/wiki/Main-Configuration)
+* [Animations](https://github.com/Niall7459/KiteBoard-Documentation/wiki/Animations)
+
+Getting help:
+* Via Spigot PM.
+
