@@ -1,8 +1,7 @@
-### Configuring KiteBoard
+# Configuring KiteBoard
 
-**Main Configuration File**
-
-```
+## Main Configuration File
+```yaml
 general:
   enable-config: true
   config-version: 4
@@ -54,9 +53,11 @@ features:
     - '&7&lWelcome <rainbow>&l&o{player}</rainbow>'
     interval: 3
 ```
-Update checking is highly recommended for new features and improvements. You may use legacy versions if you would like. If appropriate, I can provide additional support for unsupported versions.
+Update checking is highly recommended for new features and improvements.  
+You may use legacy versions if you would like.  
+If appropriate, I can provide additional support for unsupported versions.
 
-The tablist has basic multiline support. use `\n` to create a new line. <br>
+The tablist has basic multiline support. use `\n` to create a new line.  
 **Note:** Only one animation can be used in each header/footer. Using multiple ones seperated by `\n` will cause problems.
 
 Reflection features are only supported on *minecraft server versions 1.8 and above*. This includes:
