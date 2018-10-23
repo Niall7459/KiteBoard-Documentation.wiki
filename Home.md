@@ -9,9 +9,11 @@ Support is only provided for the following releases:
 
 Quick Links:
 * [Server requirements](https://github.com/Niall7459/KiteBoard-Documentation/wiki/Requirements)
+* [Commands](https://github.com/Niall7459/KiteBoard-Documentation/wiki/Commands)
 * [Main Configuration](https://github.com/Niall7459/KiteBoard-Documentation/wiki/Main-Configuration)
+* [Board Configuration](https://github.com/Niall7459/KiteBoard-Documentation/wiki/Board-Configurations)
 * [Animations](https://github.com/Niall7459/KiteBoard-Documentation/wiki/Animations)
 
-Getting help:
-* Via Spigot PM.
+Getting help:<br>
+See [Troubleshooting](https://github.com/Niall7459/KiteBoard-Documentation/wiki/Troubleshooting)
 
