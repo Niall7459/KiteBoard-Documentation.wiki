@@ -7,10 +7,12 @@ KiteBoard supports and is tested on Spigot and CraftBukkit versions 1.7 to 1.13.
 * High bandwidth broadband connection.
 
 ## Firewall
-For update checking and debug reporting, Kiteboard will make connections to SpigotMC.org for update checking and 167.99.196.184 for debug reports. This is not a requirement but may be useful for receiving updates.
+For update checking and debug reporting, Kiteboard will make connections to [SpigotMC.org](https://spigotmc.org) for update checking and 167.99.196.184 for debug reports. This is not a requirement but may be useful for receiving updates.
 
 ## Reflection features
 These features require a server running 1.8 or above.
 * Actionbar messages
 * Title messages 
 * Tablist
+
+Depending on the version do you also benefit from larger text-sizes in your scoreboard.
