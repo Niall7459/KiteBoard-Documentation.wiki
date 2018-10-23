@@ -1,1 +1,1 @@
-© Niall Lindsay 2015 | KiteBoard is proprietary software.
+© Niall Lindsay 2015-2018 | KiteBoard is proprietary software.
