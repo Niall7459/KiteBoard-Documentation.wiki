@@ -15,4 +15,8 @@ These features require a server running 1.8 or above.
 * Title messages 
 * Tablist
 
-Depending on the version do you also benefit from larger text-sizes in your scoreboard.
+## Scoreboard width
+The following line widths are supported depending on your version:
+* MC 1.7 - 1.12.2: 32 Characters (Including colour codes)
+* MC 1.13 - Present: 128 Characters (Including colour codes)
+* All scoreboards are limited to 15 maximum lines.
