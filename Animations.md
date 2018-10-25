@@ -64,7 +64,7 @@ Basicly a combination of [[fadein|Animations#fadein]] and [[fadeout|Animations#f
 **Syntax**: `<pulse pause=1 color=multi>Pulsating text</pulse>`  
 
 **Options**:
-- `pause`: amount of frames to pause the text between each fade.
+- `pause`: X times of the frames to pause the text (f.e. `20` means `20*frame-update`)
 - `color`: Selection of red, yellow, blue, cyan, white, black, multi, green<br>
 
 ### Rainbow
@@ -97,4 +97,4 @@ Adds a blinking curser and writes the text one letter at a time.
 **Options**:
 - `cursor`: The symbol to use instead of an underscore.
 - `reverse`: Untype the text after.
-- `pause`: Amount of frames to show the text once fully typed.
+- `pause`: X times of the frames to pause the text (f.e. `20` means `20*frame-update`)
