@@ -40,7 +40,7 @@ A glow/wave effect.
 - `middle`: the main glow color.
 - `end`: the ending color for the glow.
 - `size`: Size of the middle glow section. (Keep this smaller than the text itself)
-- `pause`: Amount of frames to wait before scrolling again.
+- `pause`: X times of the frames to pause the text (f.e. `20` means `20*frame-update`)
 - `normal`: The normal color when not glowing.
 
 ### Left
@@ -52,7 +52,7 @@ Makes the text be aligned to the left (Also adds spaces to reach the length of `
 - `width`: this should be the width of your scoreboard. e.g 32
 
 ### Pause
-Pauses the text for x ticks.  
+Pause the text for x times of the update-rate (f.e. `20` means `20*frame-update`)
 **Syntax**: `<pause ticks=10>Repeat this text for 10 ticks</pause>`
 
 **Options**:
