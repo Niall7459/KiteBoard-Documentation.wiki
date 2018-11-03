@@ -10,6 +10,7 @@ Animation tags can be used to create quick and effective animations.
 * [[Pause|Animations#pause]]
 * [[Pulse|Animations#pulse]]
 * [[Rainbow|Animations#rainbow]]
+* [[Rainbowwave|Animations#rainbowwave]]
 * [[Right|Animations#right]]
 * [[Scroll|Animations#scroll]]
 * [[Typewriter|Animations#typewriter]]
@@ -71,6 +72,11 @@ Basicly a combination of [[fadein|Animations#fadein]] and [[fadeout|Animations#f
 ![](https://i.imgur.com/gMH5ksY.gif)  
 Changes the color of the text repeadatly.  
 **Syntax**: `<rainbow>Creates rainbow text</rainbow>`
+
+### Rainbowwave
+![](https://i.imgur.com/b5g9Yzr.gif)  
+Similar to the rainbow-effect with the difference of the colours moving in a wave-like way.  
+**Syntax**: `<rainbowwave>Creates a rainbow wave</rainbowwave>`
 
 ### Right
 ![](https://i.imgur.com/E6rqVo9.png)  
