@@ -82,8 +82,8 @@ Similar to the rainbow-effect with the difference of the colours moving in a wav
 
 ### Wave
 ![](https://i.imgur.com/b5g9Yzr.gif)  
-Creates a color wave effect, by default the colors form a rainbow, you can customise this, as seen below:
-**Syntax: `<wave colors="&e,&a,&c">Wave effect</wave>`
+Creates a color wave effect, by default the colors form a rainbow, you can customise this, as seen below:  
+**Syntax**: `<wave colors="&e,&a,&c">Wave effect</wave>`
  
 ### Right
 ![](https://i.imgur.com/E6rqVo9.png)  
