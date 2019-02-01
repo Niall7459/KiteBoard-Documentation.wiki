@@ -15,6 +15,7 @@ Animation tags can be used to create quick and effective animations.
 * [[Right|Animations#right]]
 * [[Scroll|Animations#scroll]]
 * [[Typewriter|Animations#typewriter]]
+* [[Healthbar|Animations#healthbar]]
 
 ### Blink
 ![](https://i.imgur.com/9SHT6mF.gif)  
@@ -111,3 +112,13 @@ Adds a blinking curser and writes the text one letter at a time.
 - `cursor`: The symbol to use instead of an underscore.
 - `reverse`: Untype the text after.
 - `pause`: X times of the frames to pause the text (f.e. `20` means `20*frame-update`)
+
+### Healthbar
+![](https://i.imgur.com/gEgatXV.gif)
+Creates a dynamic healthbar based off of a value of placeholder.
+**Syntax**: `<healthbar symbol=♥ fill=&c empty=&7>{health}</healthbar>`
+
+**Options:**
+- `symbol`: The symbol to use in place of the default ♥ symbol.
+- `fill`: The color used to shade in health.
+- `empty`: The color used to fill the remainder of the healthbar
