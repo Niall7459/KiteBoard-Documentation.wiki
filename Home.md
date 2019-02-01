@@ -7,8 +7,9 @@ Please use the latest version from the [Spigot-page](https://www.spigotmc.org/re
 
 ## Support
 Support is only provided to the following versions of KiteBoard:
-* 1.6.13 - 1.6.13
-* 1.8.10 - latest
+* 1.6.13 - 1.6.13 (2017 Editions) Legacy Versions.
+* 1.8.10 - 1.8.19 (2018 Editions) Legacy Versions.
+* 2.0 - Current release (Recommended version)
 
 ## First steps
 * [[Server Requirements]]
