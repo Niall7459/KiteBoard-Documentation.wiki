@@ -2,7 +2,8 @@ Announcements can be scheduled using KiteBoard's built in announcement system po
 This uses the same syntax as cron based scheduling systems.
 
 *** Default Configuration: ***
-```announcements:
+```
+announcements:
   everyHalfHour:
     #This schedules an announcement at 12pm every day.
     time: "12 * * * *"
@@ -11,7 +12,8 @@ This uses the same syntax as cron based scheduling systems.
   anotherAnnouncement:
     time: "* * * * *"
     type: ACTIONBAR
-    message: "This action bar is triggered every minute!"```
+    message: "This action bar is triggered every minute!"
+```
 
 ### Valid Announcement Types:
 - `BOARD_GROUP`
