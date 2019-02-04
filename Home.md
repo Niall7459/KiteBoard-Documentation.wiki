@@ -14,9 +14,16 @@ Support is only provided to the following versions of KiteBoard:
 ## First steps
 * [[Server Requirements]]
 * [[Commands]]
-* [[Main Configuration]]
-* [[Board Configurations]]
+* [[Configuration]]
+  * [[Config.yml|Configuration#configyml]]
+  * [[Tablist|Configuratition#tablist]]
+  * [[Messages|Configuration#messages]]
+  * [[Scoreboards]]
 * [[Animations]]
+
+## Legacy (Versions < 2.x)
+It's recommended to update to the newest version of KiteBoard, since older versions are no longer supported.
+* [[Main Configuration]]
 
 ## Having issues?
 See [[Troubleshooting]]
