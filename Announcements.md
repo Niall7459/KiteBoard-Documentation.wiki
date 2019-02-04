@@ -1,7 +1,7 @@
 Announcements can be scheduled using KiteBoard's built in announcement system powered by cron4j.
 This uses the same syntax as cron based scheduling systems.
 
-*** Default Configuration: ***
+### Default configuration
 ```
 announcements:
   everyHalfHour:
@@ -21,27 +21,34 @@ announcements:
 - `TITLE`
 
 ### Scheduling patterns:
-(Official notation from Cron4J's website. http://www.sauronsoftware.it/projects/cron4j/manual.php#p02)
-*** Some examples: ***
+The pattern is: `[Minute] [Hour] [Day of Month] [Month] [Weekday]`
+* `[Minute]` is a number between 0 and 59.
+* `[Hour]` is a number between 0 and 23.
+* `[Day of Month]` is a number between 1 and 31, depending on the month.
+* `[Month]` is either the name of month (for example january) or a number between 1 and 12.
+* `[Weekday]` is either the name of the day (Mon, tue, wed, ...) or a number between 1 and 7.
 
-`5 * * * *`
+***Some examples***:  
+(Source: http://www.sauronsoftware.it/projects/cron4j/manual.php#p02)
+
+`5 * * * *`  
 This pattern causes a task to be launched once every hour, at the begin of the fifth minute (00:05, 01:05, 02:05 etc.).
 
-`* * * * *`
+`* * * * *`  
 This pattern causes a task to be launched every minute.
 
-`* 12 * * Mon`
+`* 12 * * Mon`  
 This pattern causes a task to be launched every minute during the 12th hour of Monday.
 
-`* 12 16 * Mon`
+`* 12 16 * Mon`  
 This pattern causes a task to be launched every minute during the 12th hour of Monday, 16th, but only if the day is the 16th of the month.
 
 Every sub-pattern can contain two or more comma separated values.
 
-`59 11 * * 1,2,3,4,5`
+`59 11 * * 1,2,3,4,5`  
 This pattern causes a task to be launched at 11:59AM on Monday, Tuesday, Wednesday, Thursday and Friday.
 
 Values intervals are admitted and defined using the minus character.
 
-`59 11 * * 1-5`
+`59 11 * * 1-5`  
 This pattern is equivalent to the previous one.
