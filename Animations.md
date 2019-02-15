@@ -55,7 +55,7 @@ Makes the text be aligned to the left (Also adds spaces to reach the length of `
 - `width`: this should be the width of your scoreboard. e.g 32
 
 ### Pause
-Pause the text for x times of the update-rate (f.e. `20` means `20*frame-update`)
+Pause the text for x times of the update-rate (f.e. `20` means `20*frame-update`)  
 **Syntax**: `<pause ticks=10>Repeat this text for 10 ticks</pause>`
 
 **Options**:
@@ -114,8 +114,8 @@ Adds a blinking curser and writes the text one letter at a time.
 - `pause`: X times of the frames to pause the text (f.e. `20` means `20*frame-update`)
 
 ### Healthbar
-![](https://i.imgur.com/gEgatXV.gif)
-Creates a dynamic healthbar based off of a value of placeholder.
+![](https://i.imgur.com/gEgatXV.gif)  
+Creates a dynamic healthbar based off of a value of placeholder.  
 **Syntax**: `<healthbar symbol=♥ fill=&c empty=&7>{health}</healthbar>`
 
 **Options:**
