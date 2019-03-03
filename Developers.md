@@ -5,8 +5,10 @@ KiteBoard has a simple set of methods to allow plugins to introduce KiteBoard fu
 
 ### Setting the visibility:
 This snippet will hide the players scoreboard.
+
 ```
-Player player;
 GroupType groupType = GroupType.SCOREBOARD;
 VisibilityType visibilityType = VisibilityType.OFF
-KiteBoardAPI.setVisibility(player, groupType, visibilityType);```
+
+KiteBoardAPI.setVisibility(player, groupType, visibilityType);
+```
