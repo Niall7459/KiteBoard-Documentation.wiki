@@ -28,5 +28,5 @@ settings:
     stay-ticks: 100
 ```
 This options only displays a board group when its defined event is triggered. `event` is the event name (one of the provided), `stay-ticks` is the amount of ticks this scoreboard will be shown for, until hidden. 
-**Note:** 20 ticks equals 1 second.
+**Note:** 20 ticks equals 1 second. Event trigger scoreboards override any current scoreboard, regardless of priority.
 
