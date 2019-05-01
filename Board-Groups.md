@@ -1,9 +1,10 @@
-# Configuring sidebars
+## Configuring sidebars
 KiteBoard has the ability to present multiple boards accordingly to permissions, which allows different scoreboards to be shown for different groups (e.g Players and Admins) and per-world scoreboards.
 
 To be able to view a board group, users will need the permission `kiteboard.group.<boardname>`.  
 For example, if you want a group to be able to view the scoreboard `admin`, you will need to assign the `kiteboard.group.admin` permission, where the board file name is `admin.yml`.  
 If a player has permission for more than one scoreboard at one time, KiteBoard will assign the highest priority scoreboard.
+See more on [[Assignment Methods]]
 
 Board configuration files are present in `plugins/KiteBoard/boards`
 
