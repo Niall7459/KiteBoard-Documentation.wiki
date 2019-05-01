@@ -5,7 +5,7 @@ Runs on CraftBukkit/Spigot 1.7 - 1.13.2
 * [[Animations]]
 * [[Announcements]]
 * [[Assignment Methods]]
-* [[Board Configurations]]
+* [[Board Groups]]
 * [[Commands]]
 * [[Configuration]]
 * [[Developers]]
