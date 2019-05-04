@@ -14,7 +14,7 @@ This is the default assignment method, if a user has the permission `kiteboard.g
 **World-based Assignment**
 ```
 settings:
-  worlds-enabled:
+  enabled-worlds:
   - world_the_nether
   priority: 10
 ```
