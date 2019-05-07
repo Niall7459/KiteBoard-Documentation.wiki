@@ -3,84 +3,110 @@ The main command is `/kiteboard` or `/kb` and will open a GUI, if no arguments a
 You need the permission `kiteboard.gui`, to see the actual GUI
 
 ## Available commands
-* [[/kb about|Commands#about]]
-* [[/kb help|Commands#help]]
-* [[/kb debug|Commands#debug]]
-* [[/kb on/off/toggle [player]|Commands#onofftoggle]]
-* [[/kb reload|Commands#reload]]
-* [[/kb reset [player]|Commands#reset]]
-* [[/kb send \<player> \<type> \<interwal> \<message>|Commands#send]]
-* [[/kb sendall \<type> \<interval> \<message>|Commands#sendall]]
-* [[/kb set \<board> [player]|Commands#set]]
-* [[/kb setall \<board>|Commands#setall]]
-* [[/kb status|Commands#status]]
+* [/kb about](#about)
+* [/kb help](#help)
+* [/kb debug](#debug)
+* [/kb on/off/toggle [player]](#onofftoggle)
+* [/kb reload](#reload)
+* [/kb reset [player]](#reset)
+* [/kb send \<player> \<type> \<interwal> \<message>](#send)
+* [/kb sendall \<type> \<interval> \<message>](#sendall)
+* [/kb set \<board> [player]](#set)
+* [/kb setall \<board>](#setall)
+* [/kb status](#status)
 
 ----
 ### About
-`/kb about`  
-Permission: `kiteboard.about`  
+> **Syntax**: `/kb about`  
+> **Permission**: `kiteboard.about`
+
 This will show the current version of KiteBoard you are running.
 
-### Help  
-`/kb help`  
-Permission: `kiteboard.help`  
+### Help
+> **Syntax**: `/kb help`  
+> **Permission**: `kiteboard.help`
+
 This will display a list of commands.
 
 ### Debug
-`/kb debug`  
-Permission: `kiteboard.debug`  
+> **Syntax**: `/kb debug`  
+> **Permission**: `kiteboard.debug`
+>
+> **This is no longer used in KiteBoard2!**
+
 This will generate a link/code to a debug report, which will look something like this:  
 `167.99.196.184/paste/?id=XXXXXX`  
 (I have not purchased a domain yet, apologies for the numbers)
 
 ### On/Off/Toggle
-* `/kb on`
-* `/kb off`
-* `/kb toggle [player]`
+> **Syntax**:  
+> ```
+> /kb on
+> /kb off
+> /kb toggle [player]
+> ```  
+> **Permission**: 
+> ```
+> kiteboard.toggle       (To change your own)
+> kiteboard.toggle.other (To change others)
+> ```
 
-Permission: `kiteboard.toggle` for yourself and `kiteboard.toggle.other` for toggling other players.  
 Enables, disables or toggles the scoreboard for you. A playername can be given as argument after the toggle-command, to enable/disable the scoreboard of that player.
 
 ### Reload
-`/kiteboard reload`  
-Permission: `kiteboard.reload`  
+> **Syntax**: `/kb reload`  
+> **Permission**: `kiteboard.reload`  
+
 This will reload the KiteBoard configuration files from the disk (including scoreboards).  
 The scoreboard will "freeze" for a moment, while the plugin reloads.
 
 ### Reset
-`/kiteboard reset [player]`  
-Optional arguments: `[player]` Reset this players board to permission based. If non specified, this will reset your own.
+> **Syntax**: `/kb reset <board>`  
+
+Resets `<board>` from you.
 
 ### Send
-`/kiteboard send <player> <type> <interval> <message>`  
-Required arguments:  
-`<player`: The player to send the message to.  
-`<type>`: One of either `actionbar`, `title`  
-`<interval>`: The interval for animation.  
-`<message>`: Message or animation string to send.  
+> **Syntax**: `/kb send <player> <type> <interval> <message>`  
+> **Permission**: `kiteboard.send`
+
+Arguments:  
+* `<player>`: The target to send the message to.  
+* `<type>`: Either `actionbar` for actionbar or `title` for title.  
+* `<interval>`: The interval for animations.  
+* `<message>`: The message to send.
+
 **Note:** The `<message>` argument supports animation strings (see [[Animations]])
 
 ### Sendall
-`/kiteboard sendall <type> <interval> <message>`  
-Required arguments:  
-`<type>`: One of either `actionbar`, `title`  
-`<interval>`: The interval for animation.  
-`<message>`: Message or animation string to send.  
-**Note:** The `<message` argument supports animation strings (see [[Animations]])
+> **Syntax**: `/kb sendall <type> <interval> <message>`  
+> **Permission**: `kiteboard.sendall`
+
+Similar to [/kb send](#send) but sends the actionbar or title to all players.  
+Arguments are all the same with the exception of `<player>` not being needed.
 
 ### Set
-`/kiteboard set <board> [player]`  
-Permission: `kiteboard.set` and `kiteboard.set.other`  
-Required arguments: `<board>` Name of the board group you want to set  
-Optional arguments: `[player]` Optional player to set the board, If non specified, it will set your own.  
-**Note: This overrides any permissions required to view the board group**
+> **Syntax**: `/kb set <board> [player]`  
+> **Permission**: 
+> ```
+> kiteboard.set       (To set for yourself)
+> kiteboard.set.other (To set for others)
+> ```
+
+Sets the scoreboard of either you or a specified player.  
+`<board>` is required while `[player]` can be optional.
+
+**This will bypass any permissions required for the player to see the scoreboard!**
 
 ### Setall
-`/kiteboard setall <board>`  
-Permission: `kiteboard.setall`  
-Required arguments: `<board>` The board group to set everyones scoreboard to.
+> **Syntax**: `/kiteboard setall <board>`  
+> **Permission**: `kiteboard.setall`
+
+Similar to [/kb set](#set) but sets the scoreboard to all online players.
+
+**This will bypass any permissions required for the players to see the scoreboard!**
 
 ### Status
-`/kiteboard status`  
-Permission: `kiteboard.status`  
+> **Syntax**: `/kiteboard status`  
+> **Permission**: `kiteboard.status`
+
 This will show enabled, disabled or unavailable features.
