@@ -55,11 +55,11 @@ Makes the text be aligned to the left (Also adds spaces to reach the length of `
 - `width`: this should be the width of your scoreboard. e.g 32
 
 ### Pause
-Pause the text for x times of the update-rate (f.e. `20` means `20*frame-update`)  
-**Syntax**: `<pause ticks=10>Repeat this text for 10 ticks</pause>`
+Pause the text for x times of the update-rate (f.e. `20` means `20*interval`)  
+**Syntax**: `<pause times=10>Repeat this text for 10 ticks</pause>`
 
 **Options**:
-- `ticks`: Amount of ticks to pause the text (20 ticks = 1 second).
+- `times`: Amount of `interval` to repeat (f.e. 20 would repeat for 20 ticks if the interval is 1).
 
 ### Pulse
 ![](https://i.imgur.com/kHrazft.gif)  
