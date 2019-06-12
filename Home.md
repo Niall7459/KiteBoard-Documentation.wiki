@@ -18,7 +18,7 @@ Support and updates are now only provided for KiteBoard 2.0
 * [[Commands]]
 * [[Configuration]]
   * [[Config.yml|Configuration#configyml]]
-  * [[Tablist|Configuratition#tablist]]
+  * [[Tablist]]
   * [[Messages|Configuration#messages]]
   * [[Scoreboards]]
 * [[Animations]]
