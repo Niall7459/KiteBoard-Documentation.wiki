@@ -1,32 +1,40 @@
 ## Assignment Methods
 
-An assignment method determines how KiteBoard chooses when to display a scoreboard for a user.
-There are 3 built in assignment methods:
+Assignment methods in KiteBoard are used to dynamically allocate different groups to different players based ona  number of criteria, currently KiteBoard supports 3 criteria:
 
-**Permission-based Assignment:**
-```
-settings:
-  default: false
+All groups in KiteBoard support a hierarchal priority system, this means scoreboards with a a higher priority will be assigned over lower ones.
+
+You can define a scoreboard priority in the settings block:
+```yaml
+setting:
   priority: 1
 ```
-This is the default assignment method, if a user has the permission `kiteboard.group.{name}` where `{name}` is the config file name, they are eligible for this scoreboard. KiteBoard will check the priority of each scoreboard and assign the highest. If `default` is set to true, this scoreboard group does not require any permission.
 
-**World-based Assignment**
-```
-settings:
-  enabled-worlds:
-  - world_the_nether
-  priority: 10
-```
-This option allows a board group to only appear in certain worlds defined in a list. KiteBoard will check the priority of each scoreboard and assign the highest.
+KiteBoard 3 introduced support to combine multiple assignment methods, this mean you can use any of the below in combination with each other.
 
-**Event-Trigger based Assignment:**
-```
-settings:
-  trigger:
-    event: "pvp_combat"
-    stay-ticks: 100
-```
-This options only displays a board group when its defined event is triggered. `event` is the event name (one of the provided), `stay-ticks` is the amount of ticks this scoreboard will be shown for, until hidden. 
-**Note:** 20 ticks equals 1 second. Event trigger scoreboards override any current scoreboard, regardless of priority.
+**World based assignment**
+Assign a scoreboard when the player is in this world
+```yaml
+assignment:
+  when-in-world:
+    type: WORLD
+    world: "world_the_end"```
 
+**Permission based assignment**
+Assign a scoreboard when the player has a certain permission (or if `default: true` this is automatically assigned)
+```yaml
+assignment:
+  when-permission:
+    type: PERMISSION
+    permission: "your.custom.permission"
+    default: true```
+
+**Event trigger based assignment**
+Assign a scoreboard when the player is involved in a specified event
+```yaml
+assignment:
+  when-join-server:
+    type: EVENT
+    event: org.bukkit.event.player.PlayerJoinEvent
+    event-player: getPlayer
+```
