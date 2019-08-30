@@ -9,6 +9,7 @@ Runs on CraftBukkit/Spigot 1.7 - 1.14
 * [[Configuration]]
 * [[Developers]]
 * [[Event Triggers]]
+* [[Language Files]]
 * [[Main Configuration]]
 * [[Server Requirements]]
 ## Issues
