@@ -9,7 +9,7 @@ The new system introduced in KiteBoard 3 allows you to hook onto any event avail
 - The method name to retrieve the player we should apply this group to, most commonly: `getPlayer`
 
 **Configuration example:**
-```
+```yaml
 assignment:
   on-player-attack-entity: 
     type: EVENT
@@ -38,8 +38,8 @@ Usage: `{event.method.method.method}`
 You can easily lookup all available methods using JavaDocs. Example for when a player get's attacked: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageByEntityEvent.html
 This page shows all available methods, we can integrate these into placeholders to display values:
 
-Get the attackers name: {event.getDamager.getName}
-Get the amount of damage: {event.getFinalDamage}
+Get the attackers name: `{event.getDamager.getName}`
+Get the amount of damage: `{event.getFinalDamage}`
 
 
 
