@@ -3,9 +3,8 @@ Runs on CraftBukkit/Spigot 1.7 - 1.14
 
 ## Pages
 * [[Animations]]
-* [[Announcements]]
 * [[Assignment Methods]]
-* [[Board Groups]]
+* [[Groups]]
 * [[Commands]]
 * [[Configuration]]
 * [[Developers]]
