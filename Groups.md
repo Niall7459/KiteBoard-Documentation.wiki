@@ -1,9 +1,9 @@
-KiteBoard has the ability to display different groups based on a number of criteria set using [[Assignment]] Methods.
+KiteBoard has the ability to display different groups based on a number of criteria set using [[Assignment Methods]].
 
 Groups are stored inside the `Scoreboard` and `Tablist` folders depending on their type, the general style of group configurations looks like this:
 
-For setting up world-based and permission-based groups see [[Assignment]]
-For setting up event-triggered groups see [[Event Triggers]
+For setting up world-based and permission-based groups see [[Assignment Methods]]
+For setting up event-triggered groups see [[Event Triggers]]
 
 ```yaml
 setting:
