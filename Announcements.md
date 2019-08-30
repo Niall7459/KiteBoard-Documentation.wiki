@@ -1,3 +1,4 @@
+**This page currently only applies to KiteBoard 2.0.0 - 2.0.15. Not currently implemented in 3.0**
 Announcements can be scheduled using KiteBoard's built in announcement system powered by cron4j.
 This uses the same syntax as cron based scheduling systems.
 
