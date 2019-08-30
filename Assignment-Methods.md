@@ -18,7 +18,8 @@ Assign a scoreboard when the player is in this world
 assignment:
   when-in-world:
     type: WORLD
-    world: "world_the_end"```
+    world: "world_the_end"
+```
 
 **Permission based assignment**
 Assign a scoreboard when the player has a certain permission (or if `default: true` this is automatically assigned)
@@ -27,7 +28,8 @@ assignment:
   when-permission:
     type: PERMISSION
     permission: "your.custom.permission"
-    default: true```
+    default: true
+```
 
 **Event trigger based assignment**
 Assign a scoreboard when the player is involved in a specified event
