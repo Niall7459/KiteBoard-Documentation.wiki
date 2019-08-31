@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/IzpGocx.png)  
-Runs on CraftBukkit/Spigot 1.7 - 1.14
+Runs on CraftBukkit/Spigot 1.7.10, 1.8.8, 1.12.2, 1.13.2, 1.14.2
 
 ## Pages
 * [[Animations and Modifiers]]
@@ -9,6 +9,7 @@ Runs on CraftBukkit/Spigot 1.7 - 1.14
 * [[Configuration]]
 * [[Developers]]
 * [[Event Triggers]]
+* [[Event Trigger Examples]]
 * [[Language Files]]
 * [[Main Configuration]]
 * [[Server Requirements]]
