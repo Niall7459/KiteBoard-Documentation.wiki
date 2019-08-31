@@ -2,19 +2,20 @@
 Animation tags can be used to create quick and effective animations.
 
 ## Available animations
-* [[Blink|Animations#blink]]
-* [[Fadein|Animations#fadein]]
-* [[Fadeout|Animations#fadeout]]
-* [[Glow|Animations#glow]]
-* [[Left|Animations#left]]
-* [[Pause|Animations#pause]]
-* [[Pulse|Animations#pulse]]
-* [[Rainbow|Animations#rainbow]]
-* [[Wave|Animations#wave]]
-* [[Right|Animations#right]]
-* [[Scroll|Animations#scroll]]
-* [[Typewriter|Animations#typewriter]]
-* [[Healthbar|Animations#healthbar]]
+* [[Blink|Animations and Modifiers#blink]]
+* [[Fadein|Animations and Modifiers#fadein]]
+* [[Fadeout|Animations and Modifiers#fadeout]]
+* [[Glow|Animations and Modifiers#glow]]
+* [[Left|Animations and Modifiers#left]]
+* [[Pause|Animations and Modifiers#pause]]
+* [[Pulse|Animations and Modifiers#pulse]]
+* [[Rainbow|Animations and Modifiers#rainbow]]
+* [[Rounding|Animations and Modifiers#round]]
+* [[Wave|Animations and Modifiers#wave]]
+* [[Right|Animations and Modifiers#right]]
+* [[Scroll|Animations and Modifiers#scroll]]
+* [[Typewriter|Animations and Modifiers#typewriter]]
+* [[Healthbar|Animations and Modifiers#healthbar]]
 
 ### Blink
 ![](https://i.imgur.com/9SHT6mF.gif)  
