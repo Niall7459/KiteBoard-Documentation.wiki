@@ -1,56 +1,19 @@
 This page is dedicated to explain the different options of your config.yml.
 
-For Scoreboards, visit the [[Scoreboard]], for tablist the [[Tablist]], for messages the [[Messages]] and for announcements the [[Announcements]] page.
+For configuring scoreboards and tablist groups, visit the [[Groups]], for messages visit the [[Language Files]] and for announcements the [[Timed Assignment]] page.
 
 ### Default config.yml
 ```yaml
-# 
-#                                                                 #
-#  #   #                       ####                               #
-#  #   #  #####  #####  #####  #   #   ###    ###   ####   ####   #
-#  #  #     #      #    #      #   #  #   #  #   #  #   #  #   #  #
-#  ###      #      #    ###    ####   #   #  #####  ####   #   #  #
-#  #  #     #      #    #      #   #  #   #  #   #  #   #  #   #  #
-#  #   #    #      #    #      #   #  #   #  #   #  #   #  #   #  #
-#  #   #  #####    #    #####  #####   ###   #   #  #   #  ####   #
-#                                                                 #
-# Made by Niall7459                                               #
-# GitHub wiki: github.com/Niall7459/KiteBoard-Documentation/wiki  #
-#                                                                 #
 general:
-  enable-config: true
-  config-version: 4
-  enable-notices: true
+  # Enable update checking.
   enable-update-check: true
-  server-time-format: hh:mm:ss
-  group-refresh:
-    enabled: true
-    interval: 20
-  board-reinstate:
-    enabled: false
-    interval: 20
-  scoreboard-show-delay: 0
-  async-scheduling: true
-features:
-  tablist:
-    enabled: true
-  welcome-message:
-    enabled: true
-    title:
-      frames:
-      - <glow>KiteBoard</glow>
-      interval: 3
-    subtitle:
-      frames:
-      - '&7Welcome, <rainbow>{player}</rainbow>'
-      interval: 10
-  actionbar-welcome:
-    enabled: true
-    frames:
-    - <fadein>Welcome, {player}</fadein>
-    - <glow normal=&f start=&9 middle=&1 end=&9 size=5>Welcome, {player}</glow>
-    - <erase>Welcome, {player}</erase>
-    interval: 3
+
+  # Enable scoreboards
+  enable-scoreboard: true
+
+  # Enable the tablist
+  enable-tablist: true
+
 ```
 
 ### Recommendations
