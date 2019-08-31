@@ -1,4 +1,4 @@
-## Assignment Methods
+## Assignment Criteria
 
 Assignment methods in KiteBoard are used to dynamically allocate different groups to different players based ona  number of criteria, currently KiteBoard supports 3 criteria:
 
