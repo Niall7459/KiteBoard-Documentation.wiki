@@ -2,7 +2,7 @@
 Runs on CraftBukkit/Spigot 1.7 - 1.14
 
 ## Pages
-* [[Animations]]
+* [[Animations and Modifiers]]
 * [[Assignment Methods]]
 * [[Groups]]
 * [[Commands]]
