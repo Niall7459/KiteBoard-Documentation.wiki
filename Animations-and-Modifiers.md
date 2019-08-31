@@ -10,7 +10,6 @@ Animation tags can be used to create quick and effective animations.
 * [[Pause|Animations#pause]]
 * [[Pulse|Animations#pulse]]
 * [[Rainbow|Animations#rainbow]]
-* [[Rainbowwave|Animations#rainbowwave]]
 * [[Wave|Animations#wave]]
 * [[Right|Animations#right]]
 * [[Scroll|Animations#scroll]]
@@ -70,16 +69,19 @@ Basicly a combination of [[fadein|Animations#fadein]] and [[fadeout|Animations#f
 - `pause`: X times of the frames to pause the text (f.e. `20` means `20*frame-update`)
 - `color`: Selection of red, yellow, blue, cyan, white, black, multi, green<br>
 
+### Round
+Rounds a decimal number
+**Syntax**: `<round mode=HALF_EVEN format=#.##>1843219.321</round>`
+**Options**
+- mode: The mode to use to round, see available modes: https://docs.oracle.com/javase/8/docs/api/java/math/RoundingMode.html
+- format: Format to round the number to, example:
+1 decimal place - #.#
+2 decimal places - #.##
+
 ### Rainbow
 ![](https://i.imgur.com/gMH5ksY.gif)  
 Changes the color of the text repeadatly.  
 **Syntax**: `<rainbow>Creates rainbow text</rainbow>`
-
-### Rainbowwave
-**(This effect is only present in 1.6.15 - 1.6.17) See "Wave" for a replacement**
-![](https://i.imgur.com/b5g9Yzr.gif)  
-Similar to the rainbow-effect with the difference of the colours moving in a wave-like way.  
-**Syntax**: `<rainbowwave>Creates a rainbow wave</rainbowwave>`
 
 ### Wave
 ![](https://i.imgur.com/b5g9Yzr.gif)  
