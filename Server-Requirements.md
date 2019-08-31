@@ -1,5 +1,12 @@
 ## Server Requirements
-KiteBoard supports and is tested on Spigot and CraftBukkit versions 1.7 to 1.13.2
+KiteBoard supports and is tested on the following Minecraft versions:
+
+* 1.7.10 - Lacks tablist features
+* 1.8.8
+* 1.12.2
+* 1.13.2
+* 1.14 - 1.14.4
+
 
 ## Recommended Hardware Requirements:
 * 3.0GHz or above quad core processor.
@@ -19,6 +26,7 @@ These features require a server running 1.8 or above.
 
 ## Scoreboard width
 The following line widths are supported depending on your version:
-* MC 1.7 - 1.12.2: 32 Characters (Including colour codes)
-* MC 1.13 - Present: 128 Characters (Including colour codes)
-* All scoreboards are limited to 15 maximum lines.
+* MC 1.7.10 - 1.12.2: 32 Characters (Including colour codes)
+* MC 1.13 - Present (KiteBoard 2.x) : 128 Characters (Including colour codes)
+* MC 1.13 - Present (KiteBoard 3.x) : Unlimited line characters.
+* All versions are limited to 15 maximum lines.
