@@ -2,6 +2,7 @@
 Runs on CraftBukkit/Spigot 1.7.10, 1.8.8, 1.12.2, 1.13.2, 1.14.x
 
 ## Pages
+* [[Home]]
 * [[Animations and Modifiers]]
 * [[Assignment Methods]]
 * [[Groups]]
@@ -10,7 +11,7 @@ Runs on CraftBukkit/Spigot 1.7.10, 1.8.8, 1.12.2, 1.13.2, 1.14.x
 * [[Developers]]
 * [[Event Triggers]]
 * [[Event Trigger Examples]]
-* [[Language Files]]
+* [[Frequently Asked Questions]]
 * [[Main Configuration]]
 * [[Server Requirements]]
 ## Issues
