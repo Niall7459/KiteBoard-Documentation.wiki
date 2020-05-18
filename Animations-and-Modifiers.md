@@ -1,127 +1,218 @@
-# Using Animation Tags
-Animation tags can be used to create quick and effective animations.
+# Animations and Modifiers
+If you're looking for information on the Animations expansion, see the [placeholder page](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#animations)
+### Skip to:
+- [Align](#Align)
+- [Appear](#Appear)
+- [Erase](#Erase)
+- [Flash](#Flash)
+- [Fade](#Fading-text)
+- [Format](#Format-number)
+- [Health Bar](#Health-Bar)
+- [Marquee](#Marquee)
+- [Pause](#Pause)
+- [Pulse](#Pulse)
+- [Rainbow](#Rainbow)
+- [Shine](#Shine)
+- [Typewriter](#Typewriter)
+- [Wave](#Wave)
 
-## Available animations
-* [[Blink|Animations and Modifiers#blink]]
-* [[Fadein|Animations and Modifiers#fadein]]
-* [[Fadeout|Animations and Modifiers#fadeout]]
-* [[Glow|Animations and Modifiers#glow]]
-* [[Left|Animations and Modifiers#left]]
-* [[Pause|Animations and Modifiers#pause]]
-* [[Pulse|Animations and Modifiers#pulse]]
-* [[Rainbow|Animations and Modifiers#rainbow]]
-* [[Rounding|Animations and Modifiers#round]]
-* [[Wave|Animations and Modifiers#wave]]
-* [[Right|Animations and Modifiers#right]]
-* [[Scroll|Animations and Modifiers#scroll]]
-* [[Typewriter|Animations and Modifiers#typewriter]]
-* [[Healthbar|Animations and Modifiers#healthbar]]
+### Animation format:
+HTML Parser
+```html
+<tag-name option1 option2=false, option3=&0>Animation text</tag-name>
+```
 
-### Blink
-![](https://i.imgur.com/9SHT6mF.gif)  
-Makes a text blink (appear and disappear)  
-**Syntax**: `<blink>Blinking text</blink>`
+All animation options use american spelling.
 
-### Fadein
-![](https://i.imgur.com/WihXA0s.gif)  
-Lets a text fade in.  
-**Syntax**: `<fadein>Text goes from black to white</fadein>`
+## Align
+![](https://i.imgur.com/2R0ULXE.png)
 
-### Fadeout
-![](http://167.99.196.184/images/uploads/S7dntahjDb.png)  
-Lets a text fade out.  
-**Syntax**: `<fadeout>Text goes from white to black</fadeout>`
+This animation uses implicit boolean options. A true value is not required and will be inferred as long as the option name is present. (Introduced v3.1, May 2020)
+
+**Align left:**
+```html
+<align left width=32>Text aligned left</align>
+```
+**Align right:**
+```html
+<align right width=32>Text aligned right</align>
+```
+| Option | Description                         | Default |
+|--------|-------------------------------------|---------|
+| Width  | Width of container to align within. | 32      |
+| Left   | Align left                          | false   |
+| Right  | Align right                         | false   |
 
 
-### Glow
-![](https://i.imgur.com/BpVMGz2.gif)  
-A glow/wave effect.  
-**Syntax**: `<glow normal=&7 start=&d middle=&5 end=&d size=5 pause=10>Glowing text</glow>`
+## Appear
+![](https://i.imgur.com/n9Soj1p.gif)
 
-**Options**:  
-- `start`: the starting color combination for the glow
-- `middle`: the main glow color.
-- `end`: the ending color for the glow.
-- `size`: Size of the middle glow section. (Keep this smaller than the text itself)
-- `pause`: X times of the frames to pause the text (f.e. `20` means `20*frame-update`)
-- `normal`: The normal color when not glowing.
+Make text appear
 
-### Left
-![](https://i.imgur.com/Rw1GKqz.png)  
-Makes the text be aligned to the left (Also adds spaces to reach the length of `width`)  
-**Syntax**: `<left width=32>Align text left</left>`
+```html
+<appear>Appearing text</appear>
+```
 
-**Options**:
-- `width`: this should be the width of your scoreboard. e.g 32
+With a fading effect:
 
-### Pause
-Pause the text for x times of the update-rate (f.e. `20` means `20*interval`)  
-**Syntax**: `<pause times=10>Repeat this text for 10 ticks</pause>`
+```html
+<appear fade>Appearing text</appear>
+```
 
-**Options**:
-- `times`: Amount of `interval` to repeat (f.e. 20 would repeat for 20 ticks if the interval is 1).
+## Erase
+![](https://i.imgur.com/TrQCcJ5.gif)
 
-### Pulse
-![](https://i.imgur.com/kHrazft.gif)  
-Basicly a combination of [[fadein|Animations#fadein]] and [[fadeout|Animations#fadeout]].  
-**Syntax**: `<pulse pause=1 color=multi>Pulsating text</pulse>`  
+Erase text
+```html
+<erase>Erasing text</erase>
+```
 
-**Options**:
-- `pause`: X times of the frames to pause the text (f.e. `20` means `20*frame-update`)
-- `color`: Selection of red, yellow, blue, cyan, white, black, multi, green<br>
+With a fading effect:
 
-### Round
-Rounds a decimal number
-**Syntax**: `<round mode=HALF_EVEN format=#.##>1843219.321</round>`
-**Options**
-- mode: The mode to use to round, see available modes: https://docs.oracle.com/javase/8/docs/api/java/math/RoundingMode.html
-- format: Format to round the number to, example:
-1 decimal place - #.#
-2 decimal places - #.##
+```html
+<erase fade>Erasing text</erase>
+```
 
-### Rainbow
-![](https://i.imgur.com/gMH5ksY.gif)  
-Changes the color of the text repeadatly.  
-**Syntax**: `<rainbow>Creates rainbow text</rainbow>`
 
-### Wave
-![](https://i.imgur.com/b5g9Yzr.gif)  
-Creates a color wave effect, by default the colors form a rainbow, you can customise this, as seen below:  
-**Syntax**: `<wave colors="&e,&a,&c">Wave effect</wave>`
- 
-### Right
-![](https://i.imgur.com/E6rqVo9.png)  
-Aligns the text to the right.  
-**Syntax**: `<right width=32>Align right</right>`
+## Flash
+![](https://i.imgur.com/99pdZmb.gif)  
+```html
+<flash>Flashing text</flash>
+```
 
-**Options**:
-- `width`: this should be the width of your scoreboard. e.g 32
+## Fading text
+![](https://i.imgur.com/XRT4vA2.gif)
+![](https://i.imgur.com/RwJANJf.gif)
 
-### Scroll
-![](https://i.imgur.com/K4J1GXY.gif)  
-Makes scrolling text.  
-**Syntax**: `<scroll width=32 space=32>This will create scrolling text</scroll>`
+**Available variants:**<br>
+This animation uses implicit boolean options. A true value is not required and will be inferred as long as the option name is present. (Introduced v3.1, May 2020)
 
-**Options**:
-- `width`: the width of the scroller.
-- `space`: space between each scrolling text section
+**Fade in:**
+```html
+<fade in>Text fading in</fade>
+```
 
-### Typewriter
-![](https://i.imgur.com/H13aVTZ.gif)  
-Adds a blinking curser and writes the text one letter at a time.  
-**Syntax**: `<typewriter cursor=_ reverse=true pause=10>This text will be typed</typewriter>`  
+**Fade out:**
+```html
+<fade out>Text fading out</fade>
+```
 
-**Options**:
-- `cursor`: The symbol to use instead of an underscore.
-- `reverse`: Untype the text after.
-- `pause`: X times of the frames to pause the text (f.e. `20` means `20*frame-update`)
+## Format number
+Format a decimal number
 
-### Healthbar
+```html
+<format format=#.## mode=HALF_EVEN></format>
+```
+| Option | Description                                                                                                                                                          | Default   |
+|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
+| Format | The decimal format used to format this number, see [Decimal Formatting](https://docs.oracle.com/javase/tutorial/i18n/format/decimalFormat.html) for more information | #.##      |
+| Mode   | Rounding mode to use when formatting, see [Rounding Modes](https://docs.oracle.com/javase/7/docs/api/java/math/RoundingMode.html) for more information               | HALF_EVEN |
+
+## Health bar
 ![](https://i.imgur.com/gEgatXV.gif)  
-Creates a dynamic healthbar based off of a value of placeholder.  
-**Syntax**: `<healthbar symbol=♥ fill=&c empty=&7>{health}</healthbar>`
+Creates a healthbar
 
-**Options:**
-- `symbol`: The symbol to use in place of the default ♥ symbol.
-- `fill`: The color used to shade in health.
-- `empty`: The color used to fill the remainder of the healthbar
+```html
+<healthbar symbol=♥ fill=&c empty=&7 size=10 max=20>%player_health%</healthbar>
+```
+
+| Option | Description                                                                                                                | Default |
+|--------|----------------------------------------------------------------------------------------------------------------------------|---------|
+| Symbol | Symbol used to represent the health bar                                                                                    | ♥       |
+| Fill   | Colour to fill the health bar with                                                                                         | &c      |
+| Empty  | Colour to fill the empty health bar with                                                                                   | &7      |
+| Size   | Number of symbols used to represent healthbar                                                                              | 10      |
+| Max    | Maximum value of health bar. This should be an entity's max health. For event triggers use: {event.getEntity.getMaxHealth} | 20      |
+
+## Marquee
+![](https://i.imgur.com/3JXVRMa.gif)  
+
+Create marquee/scrolling text 
+```html
+<marquee width=32 space=32>Scrolling text</marquee>
+```
+| Option | Description                                                                                         | Default |
+|--------|-----------------------------------------------------------------------------------------------------|---------|
+| Width  | Width of container to fit the scroller within                                                       | 32      |
+| Space  | Whitespace between scrolling the text again. This is required to be longer than the provided width. | 32      |
+
+
+## Pause
+Repeat text for a number of frames.
+```html
+<pause times=10>This text is repeated for 10 frames</pause>
+```
+| Option | Description                              | Default |
+|--------|------------------------------------------|---------|
+| Times  | Amount of frames to repeat this text for | 10      |
+
+## Pulse
+![](https://i.imgur.com/S1A0v1e.gif)
+
+Create pulsing text
+
+```html
+<pulse color=multi pause=1>Pulsating text</pulse>
+```
+| Option | Description                                                                       | Default |
+|--------|-----------------------------------------------------------------------------------|---------|
+| Color  | Color to pulse, one of: multi, white, black, red, yellow, blue, pink, green, cyan | multi   |
+| Pause  | Amount of frames to hold full brightness at                                       | 1       |
+
+
+## Rainbow
+![](https://i.imgur.com/K4NPxrA.gif)  
+
+Creates a rainbow color cycle of text.
+
+```html
+<rainbow>Rainbow text</rainbow>
+```
+
+## Shining text
+![](https://i.imgur.com/J7evybp.gif)  
+
+```html
+<shine>Shining Text</shine>
+```
+
+```html
+<shine start=&9 middle=&4 end=&9 normal=&7>Shining Text</shine>
+```
+Available options:
+| Option | Description                                              | Default |
+|--------|----------------------------------------------------------|---------|
+| Start  | Starting shine colour                                    | &d      |
+| Middle | Primary shine color                                      | &5      |
+| End    | Ending shine color                                       | &d      |
+| Size   | Size of the shine                                        | 5       |
+| Normal | Normal text color                                        | &f      |
+| Speed  | Step to iterate through the text per frame               | 1       |
+| Pause  | Amount of frames to pause before running the shine again | 10      |
+
+## Typewriter
+![](https://i.imgur.com/dCoRGVp.gif)  
+
+Create typing text with flashing cursor
+```html
+<typewriter cursor=_ pause=10 reverse>Typing text</typewriter>
+```
+| Option  | Description                                    | Default |
+|---------|------------------------------------------------|---------|
+| Cursor  | Character to use as the flashing symbol        | _       |
+| Pause   | Amount of frames to pause after typing.        | 10      |
+| Reverse | Reverses the animation with un-typing the text | True    |
+
+## Wave
+![](https://i.imgur.com/drKlRXT.gif)
+
+```html
+<wave>Rainbow wave text</wave>
+```
+Customising the colors:
+```html
+<wave colors=&e,&a,&c>Wave text</wave>
+```
+| Option | Description                    | Default              |
+|--------|--------------------------------|----------------------|
+| Colors | Comma separated list of colors | &c,&e,&6,&a,&9,&1,&d |
