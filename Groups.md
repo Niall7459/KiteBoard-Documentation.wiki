@@ -1,17 +1,18 @@
-KiteBoard has the ability to display different groups based on a number of criteria set using [[Assignment Methods]].
+KiteBoard has the ability to display different groups based on a number of criteria set using [[Assignment Criteria]].
 
 Groups are stored inside the `Scoreboard` and `Tablist` folders depending on their type, the general style of group configurations looks like this:
 
-For setting up world-based and permission-based groups see [[Assignment Methods]]
+For setting up world-based and permission-based groups see [[Assignment Criteria]]
 For setting up event-triggered groups see [[Event Triggers]]
 
+## Basic group layout
 ```yaml
 setting:
   priority: 1
   advanced: false
 
-assignment:
-  default-permissions:
+criteria:
+  1:
     type: PERMISSION
     permission: "kiteboard.group.default"
     default: true
@@ -23,24 +24,26 @@ content:
   - "&7{player}"
   - ""
   - "&e&l» &d&lNews:"
-  - "2|&7<scroll>This scoreboard is powered by KiteBoard3.</scroll>"
+  - "2|&7<marquee>This scoreboard is powered by KiteBoard3.</marquee>"
   - ""
   - "&e&l» &d&lAbout:"
   - "&7www.kitesoftware.net"
   - "&8&m--------------------------"
 ```
-By putting a `2|` separator and number allows you to specify the interval rate, in ticks, there are 20 ticks in one second.
+By putting a `2|` separator and number allows you to specify the interval rate, in ticks, 20 ticks = one second.
 
+## Advanced group layout
 You can also enable advanced configuration by setting `advanced: true` in the `setting` block. Advanced configuration allows you to specify more than one frame per line and is useful for creating text that changes or contains multiple animations.
 
-Here is an example of an advanced configuration of the same scoreboard:
+Here is an example of an advanced configuration of the same group above:
+
 ```yaml
 setting:
   priority: 1
-  advanced: false
+  advanced: true #THIS MUST BE SET TRUE
 
-assignment:
-  default-permissions:
+criteria:
+  1:
     type: PERMISSION
     permission: "kiteboard.group.default"
     default: true
@@ -72,7 +75,7 @@ content:
     interval: 100
   6:
     frames:
-      - "&7<scroll>This scoreboard is powered by KiteBoard3.</scroll>"
+      - "&7<marquee>This scoreboard is powered by KiteBoard3.</marquee>"
     interval: 2
   7:
     frames:
