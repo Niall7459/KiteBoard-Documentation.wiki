@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://i.imgur.com/ckxITEH.png">
-</p>
-
 ## Pages
 * [[Home]]
 * [[Animations and Modifiers]]
