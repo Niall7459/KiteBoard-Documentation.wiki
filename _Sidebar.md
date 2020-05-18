@@ -1,19 +1,18 @@
-![](https://i.imgur.com/IzpGocx.png)  
-Supported versions:
-Bukkit/Spigot 1.7.10, 1.8.8, 1.12.2, 1.13.2, 1.14.x
+<p align="center">
+  <img src="https://i.imgur.com/ckxITEH.png">
+</p>
 
 ## Pages
 * [[Home]]
 * [[Animations and Modifiers]]
-* [[Assignment Methods]]
+* [[Assignment Criteria]]
 * [[Groups]]
 * [[Commands]]
 * [[Configuration]]
-* [[Developers]]
+* [[Developer API]]
 * [[Event Triggers]]
 * [[Event Trigger Examples]]
 * [[Frequently Asked Questions]]
-* [[Main Configuration]]
 * [[Server Requirements]]
 ## Issues
 See [[Troubleshooting]]
