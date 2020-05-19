@@ -1,1 +1,1 @@
-© Niall7459 2015-2019 | Wiki Contributors: [Andre601](/Andre601)
+KiteBoard © Niall7459 2015 - 2020 | Contributors: [Andre601](/Andre601)
