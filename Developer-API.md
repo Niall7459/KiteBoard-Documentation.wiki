@@ -106,7 +106,8 @@ The KiteBoard Interface serves as the entry point for third-party applications t
 
 ## Managing groups
 ### Group Types
-Table 1, Available group types:
+**Table 1**: Available values on enumeration `GroupType`
+
 | Name                 	| Description                                                   	| Since 	|
 |----------------------	|----------------------------------------------------------------	|-------	|
 | GroupType.SCOREBOARD 	| Refers to the on-screen sidebar displayed to users             	| 1.0   	|
@@ -125,8 +126,8 @@ Optional<Group> result = groupManager.getGroup("main_board", GroupType.SCOREBOAR
 ```
 ### Group information
 
-Table 2, public methods on Group
-**Group Methods**
+**Table 2**: Public methods on class `Group`
+
 | Method 	| Description 	| Return type 	|
 |--------------	|-------------------------------------	|-------------	|
 | getName 	| Get the group name 	| String 	|
@@ -156,7 +157,9 @@ criteriaRegistry.unregister(id);
 
 **Internal criteria**
 
-Table 3, default criteria provided by KiteBoard. Note: Mutable criteria cannot be unregistered or constructed via a factory.
+**Table 3**: Default criteria provided by KiteBoard
+
+Note: Mutable criteria cannot be unregistered or constructed via a factory.
 | Identifier 	| Description 	| Mutable 	|
 |------------	|---------------------------------------------------------------	|---------	|
 | PERMISSION 	| Permission based criteria, see [[Assignment Criteria]] 	| YES 	|
@@ -213,7 +216,7 @@ This criteria needs registering with the CriteriaRegistry before it can be used 
 - Criteria should make sure they have a defined toString method that describes the criteria.
 - Criteria identifier's should always be in upper case, and prefer underscores over spaces
 
-Table 4, Identifier naming rules.
+**Table 4** Identifier naming rules.
 | Identifier 	| Allowed 	|
 |-------------	|---------	|
 | PLAYER 	| YES 	|
@@ -304,7 +307,7 @@ Player bukkitPlayer = user.getPlayer();
 ### Supported user operations
 Some methods are currently only supported with certain GroupType values in mind. Attempting to invoke a method with an unsupported group type will throw an UnsupportedOperationException.
 
-Table 5, supported GroupType operations on KiteUser
+**Table 5** supported `GroupType` operations on class `KiteUser`
 | Name              	| GroupType.SCOREBOARD 	| GroupType.TABLIST 	|
 |-------------------	|----------------------	|-------------------	|
 | refreshGroup     	| Supported            	| Supported         	|
@@ -351,7 +354,8 @@ if (group.isPresent()) {
 } else {
   // no scoreboard assigned.
   user.getPlayer().sendMessage("You do not have a scoreboard");
-}```
+}
+```
 
 
 **Overriding a group**
@@ -386,7 +390,8 @@ See [Table 1: Group Types](#Group-types) for available group types.
 ```java
 if (user.isGroupOverridden(GroupType.SCOREBOARD)) {
   //scoreboard is overridden
-}```
+}
+```
 
 
 **Removing an overridden group**
