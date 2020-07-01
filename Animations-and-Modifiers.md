@@ -1,5 +1,10 @@
 # Animations and Modifiers
 If you're looking for information on the Animations expansion, see the [placeholder page](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#animations)
+
+### Notes:
+- All animations use their american counterpart spelling.
+- Some animations or their specific options require KiteBoard 3.2 running on a 1.16 server.
+
 ### Skip to:
 - [Align](#Align)
 - [Appear](#Appear)
@@ -7,6 +12,7 @@ If you're looking for information on the Animations expansion, see the [placehol
 - [Flash](#Flash)
 - [Fade](#Fading-text)
 - [Format](#Format-number)
+- [Gradient](#Gradient)
 - [Health Bar](#Health-Bar)
 - [Marquee](#Marquee)
 - [Pause](#Pause)
@@ -87,6 +93,22 @@ With a fading effect:
 **Available variants:**<br>
 This animation uses implicit boolean options. A true value is not required and will be inferred as long as the option name is present. (Introduced v3.1, May 2020)
 
+Some options in this animation require KiteBoard 3.2 running on Minecraft 1.16 or above.
+
+| Option | Description | Default |
+|-|-|-|
+| in | Fade from black to white | false |
+| out | Fade from white to black | false |
+| from | (3.2/1.16+ only) Specify fade from colour | #000000 |
+| to | (3.2/1.16+ only) Specify fade to colour | #FFFFFF |
+| hsb | (3.2/1.16+ only) Use HSB colour interpolation for fading gradient | false |
+| length | (3.2/1.16+ only) Amount of frames to generate for the fade | 10 |
+
+**Fading from Red to Blue (3.2/1.16+ only)**
+```html
+<fade from=#FF0000 to=#0000FF>Fade from red to blue</fade>
+```
+
 **Fade in:**
 ```html
 <fade in>Text fading in</fade>
@@ -97,16 +119,38 @@ This animation uses implicit boolean options. A true value is not required and w
 <fade out>Text fading out</fade>
 ```
 
+
+
 ## Format number
 Format a decimal number
 
 ```html
-<format format=#.## mode=HALF_EVEN></format>
+<format format=#.## mode=HALF_EVEN>2.5424</format>
 ```
 | Option | Description                                                                                                                                                          | Default   |
 |--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
 | Format | The decimal format used to format this number, see [Decimal Formatting](https://docs.oracle.com/javase/tutorial/i18n/format/decimalFormat.html) for more information | #.##      |
 | Mode   | Rounding mode to use when formatting, see [Rounding Modes](https://docs.oracle.com/javase/7/docs/api/java/math/RoundingMode.html) for more information               | HALF_EVEN |
+
+## Gradient 
+![Gradient](https://i.imgur.com/2PhV3bd.png)
+
+**This animation utilises hexadecimal colours and is only available on KiteBoard 3.2 with Minecraft 1.16**
+
+```html
+<gradient from=#FF0000 to=#0000FF>Text with red to blue gradient</gradient>
+<gradient rainbow>Text with a rainbow gradient</gradient>
+<gradient colors=#FF000,#00FF00,#0000FF>Text with a red to green to blue gradient.</gradient>
+```
+
+| Option | Description | Default |
+|-|-|-|
+| From | Starting colour of the gradient | #FF0000 |
+| To | Ending colour of the gradient | #0000FF |
+| Colors | A list of colours to be used for advanced gradients (This overrides the to & from parameters) |  |
+| Rainbow | Set the gradient to a rainbow, this enables the HSB option | false |
+| Hsb | Use HSB colour interpolation (required for rainbow) | false |
+
 
 ## Health bar
 ![](https://i.imgur.com/gEgatXV.gif)  
@@ -156,18 +200,22 @@ Create pulsing text
 ```
 | Option | Description                                                                       | Default |
 |--------|-----------------------------------------------------------------------------------|---------|
-| Color  | Color to pulse, one of: multi, white, black, red, yellow, blue, pink, green, cyan | multi   |
+| Color  | Colour to pulse, one of: multi, white, black, red, yellow, blue, pink, green, cyan | multi   |
 | Pause  | Amount of frames to hold full brightness at                                       | 1       |
 
 
 ## Rainbow
 ![](https://i.imgur.com/K4NPxrA.gif)  
 
-Creates a rainbow color cycle of text.
+Creates a rainbow colour cycle of text.
 
 ```html
 <rainbow>Rainbow text</rainbow>
 ```
+| Option | Description | Default |
+|-|-|-|
+| Smooth | (3.2/1.16+ only) Enable 1.16 hex colour support | `true` on 1.16 and above |
+| Length | (3.2/1.16+ only) Length of gradient | 20 |
 
 ## Shining text
 ![](https://i.imgur.com/J7evybp.gif)  
@@ -183,10 +231,10 @@ Available options:
 | Option | Description                                              | Default |
 |--------|----------------------------------------------------------|---------|
 | Start  | Starting shine colour                                    | &d      |
-| Middle | Primary shine color                                      | &5      |
-| End    | Ending shine color                                       | &d      |
-| Size   | Size of the shine                                        | 5       |
-| Normal | Normal text color                                        | &f      |
+| Middle | Primary shine colour                                      | &5      |
+| End    | Ending shine colour                                       | &d      |
+| Size   | Length of the shine                                        | 5       |
+| Normal | Normal text colour                                        | &f      |
 | Speed  | Step to iterate through the text per frame               | 1       |
 | Pause  | Amount of frames to pause before running the shine again | 10      |
 
@@ -209,10 +257,15 @@ Create typing text with flashing cursor
 ```html
 <wave>Rainbow wave text</wave>
 ```
-Customising the colors:
+Customising the colours:
 ```html
 <wave colors=&e,&a,&c>Wave text</wave>
 ```
-| Option | Description                    | Default              |
-|--------|--------------------------------|----------------------|
-| Colors | Comma separated list of colors | &c,&e,&6,&a,&9,&1,&d |
+
+| Option | Description | Default |
+|-|-|-|
+| Colors | List of colours for the wave | &c,&e,&6,&a,&9,&1,&d |
+| Colors | (3.2/1.16+ only) List of colours for the wave (1.16 +, requires hex codes) | #FF0000 |
+| Hsb | (3.2/1.16+ only) HSB Colour interpolation mode | false (set to true if one colour is provided) |
+| Length | (3.2/1.16+ only) Length of gradient | 30 |
+| Smooth | (3.2/1.16+ only) Enable 1.16 hex colour support | `true` on 1.16 and aboe |
