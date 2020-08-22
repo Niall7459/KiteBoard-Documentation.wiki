@@ -38,7 +38,7 @@ mvn install:install-file
 -Dfile=kiteboard-api-1.0-SNAPSHOT.jar 
 -DgroupId=net.kitesoftware
 -DartifactId=kiteboard-api 
--Dversion=3.1 
+-Dversion=3.2.2
 -Dpackaging=jar 
 -DgeneratePom=true
 ```
@@ -48,7 +48,7 @@ mvn install:install-file
 <dependency>
   <groupId>net.kitesoftware</groupId>
   <artifactId>kiteboard-api</artifactId>
-  <version>3.1</version>
+  <version>3.2.2</version>
 </dependency>
 ```
 
@@ -59,7 +59,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly "net.kitesoftware:kiteboard-api:3.1"
+    compileOnly "net.kitesoftware:kiteboard-api:3.2.2"
 }
 ```
 ### Preparing your Plugin
@@ -138,7 +138,7 @@ Optional<Group> result = groupManager.getGroup("main_board", GroupType.SCOREBOAR
 
 **Group criteria**
 
-The getCriteria method returns an object of type Criteria. If the group is configured with a nested criteria or multiple criteria, it's likely the return type is a `CriteriaGroup`, see [Traversing criteria](#Traversing-criteria)
+The getCriteria method returns an object of type Criteria. If the group is configured with a nested criteria or multiple criteria, it's likely the return type is a `CriteriaContainer`, see [Traversing criteria](#Traversing-criteria)
 
 ## Managing Criteria
 ### Criteria Registry
@@ -159,13 +159,12 @@ criteriaRegistry.unregister(id);
 
 **Table 3**: Default criteria provided by KiteBoard
 
-Note: Mutable criteria cannot be unregistered or constructed via a factory.
-| Identifier 	| Description 	| Mutable 	|
-|------------	|---------------------------------------------------------------	|---------	|
-| PERMISSION 	| Permission based criteria, see [[Assignment Criteria]] 	| YES 	|
-| WORLD 	| World based criteria, see [[Assignment Criteria]] 	| YES 	|
-| EVENT 	| Event based criteria, see [[Assignment Criteria]] 	| YES 	|
-| COMPOSITE 	| Group criteria, see [[Assignment Criteria#Advanced-criteria]] 	| NO 	|
+| Identifier 	| Description 	|
+|------------	|---------------------------------------------------------------|
+| PERMISSION 	| Permission based criteria, see [[Assignment Criteria]] 	|
+| WORLD 	| World based criteria, see [[Assignment Criteria]] 	|
+| EVENT 	| Event based criteria, see [[Assignment Criteria]] 	|
+| CONTAINER 	| Group criteria, see [[Assignment Criteria#Advanced-criteria]]|
 
 
 ### Criteria Factories
@@ -277,9 +276,9 @@ Criteria criteria = group.getCriteria();
 traverse(criteria)
 
 private void traverse(Criteria criteria) {
-  if (criteria instanceof CriteriaGroup) {
-    CriteriaGroup group = (CriteriaGroup) criteria;
-    for (Criteria subCriteria : group) {
+  if (criteria instanceof CriteriaContainer) {
+    CriteriaContainer container = (CriteriaContainer) criteria;
+    for (Criteria subCriteria : container.getCriteria()) {
       traverse(criteria);
     }
   } else {
@@ -310,7 +309,7 @@ Some methods are currently only supported with certain GroupType values in mind.
 **Table 5** supported `GroupType` operations on class `KiteUser`
 | Name              	| GroupType.SCOREBOARD 	| GroupType.TABLIST 	|
 |-------------------	|----------------------	|-------------------	|
-| refreshGroup     	| Supported            	| Supported         	|
+| updateGroup     	| Supported            	| Supported         	|
 | setGroupOverride  	| Supported            	| Supported         	|
 | isGroupOverridden 	| Supported            	| Supported         	|
 | isGroupEnabled    	| Supported            	| Unsupported       	|
@@ -321,14 +320,14 @@ Some methods are currently only supported with certain GroupType values in mind.
 
 Refresh a specific group type:
 ```java
-user.refreshGroup(GroupType.SCOREBOARD);
+user.updateGroup(GroupType.SCOREBOARD);
 ```
 See [Table 1: Group Types](#Group-types) for available group types.
 
 Refreshing all a user's groups:
 
 ```java
-user.refreshGroups();
+user.updateGroups();
 ```
 
 **Get the current assigned group**
@@ -438,11 +437,3 @@ if (user.isGroupEnabled(GroupType.SCOREBOARD)) {
     //scoreboard is visible
 }
 ```
-
-
-### Best Practices
-- Criteria identifier's are always upper case.
-- Criteria should always override the toString method.
-- Application's should prefer use of the Criteria API over the User API when handling Group assignment, doing so allows proper intended functionality through the priority and criteria system.
-- Avoid calling KiteUser#refreshGroups() very frequently. The internal group updater should be fast enough to update groups.
-- Do not implement interfaces when an abstract class exists. e.g Never implement the Criteria, always extend the AbstractCriteria class.
